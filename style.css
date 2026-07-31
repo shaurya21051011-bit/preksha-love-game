@@ -1,0 +1,462 @@
+body {
+
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+
+    background: radial-gradient(circle, #3b003b, #000);
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Courier New", monospace;
+
+}
+
+
+/* Floating Hearts */
+
+body::before {
+
+    content: "❤️ 💗 💕 ❤️ 💖 💘";
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 45px;
+
+    opacity: .15;
+
+    animation: float 8s linear infinite;
+
+    pointer-events: none;
+
+}
+
+
+
+/* ALL PAGES */
+
+.screen,
+#loading,
+#page2,
+#achievement,
+#amazing,
+#result {
+
+    text-align: center;
+
+    animation: appear 0.8s ease;
+
+}
+
+
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+/* HEADINGS */
+
+h1{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    color:pink;
+
+}
+
+
+
+/* PARAGRAPH */
+
+p{
+
+    font-size:24px;
+
+}
+
+
+
+/* BUTTONS */
+
+button{
+
+    margin:15px;
+
+    padding:18px 45px;
+
+    font-size:20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    background:pink;
+
+    color:black;
+
+    transition:.3s;
+
+    box-shadow:0 0 20px pink;
+
+}
+
+button:hover{
+
+    transform:scale(1.12);
+
+    box-shadow:0 0 35px hotpink;
+
+}
+
+
+
+/* LOADING BAR */
+
+.bar{
+
+    width:320px;
+
+    height:20px;
+
+    border:2px solid pink;
+
+    margin:30px auto;
+
+}
+
+#progress{
+
+    width:0%;
+
+    height:100%;
+
+    background:pink;
+
+    transition:3s;
+
+}
+
+
+
+/* BOY */
+
+.pixel-boy{
+
+    font-size:70px;
+
+    animation:bounce 1s infinite alternate;
+
+}
+
+
+
+/* CAT GIF */
+
+.cat img{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:contain;
+
+    animation:catPop .8s ease;
+
+    filter:drop-shadow(0 0 20px hotpink);
+
+}
+
+
+
+/* HEARTS */
+
+.hearts{
+
+    font-size:40px;
+
+    margin:20px 0;
+
+    animation:heartsFloat 3s infinite;
+
+}
+
+
+
+/* ACHIEVEMENT BOX */
+
+.achievement-box{
+
+    width:360px;
+
+    margin:35px auto;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:#ffd6e5;
+
+    color:black;
+
+    border:5px solid white;
+
+    border-radius:15px;
+
+}
+
+.achievement-box p{
+
+    margin:0;
+
+    font-size:18px;
+
+}
+
+.achievement-box h2{
+
+    margin:5px 0;
+
+    color:red;
+
+}
+
+
+
+/* AMAZING PAGE */
+
+#amazing .cat{
+
+    font-size:90px;
+
+    animation:bounce 1s infinite alternate;
+
+}
+
+#amazing h1{
+
+    max-width:700px;
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+/* RESULT PAGE */
+
+#result h1{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    line-height:1.5;
+
+    animation:pulse 2s infinite;
+
+}
+
+#result button{
+
+    margin-top:25px;
+
+}
+
+
+
+/* ANIMATIONS */
+
+@keyframes appear{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+@keyframes bounce{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-18px);
+
+    }
+
+}
+
+
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+@keyframes heartsFloat{
+
+    0%{
+
+        transform:translateY(10px);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(10px);
+
+    }
+
+}
+
+
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(100vh);
+
+    }
+
+    to{
+
+        transform:translateY(-100vh);
+
+    }
+
+}
+
+
+
+@keyframes catPop{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.4) rotate(-15deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1) rotate(0);
+
+    }
+
+}
+
+/* GIF PAGES */
+
+#hugPage img,
+#flowersPage img{
+
+    width:300px;
+
+    max-width:90%;
+
+    border-radius:20px;
+
+    box-shadow:0 0 25px hotpink;
+
+    margin:20px 0;
+
+}
+
+
+
+/* LETTER */
+
+#letterPage{
+
+    max-width:750px;
+
+    padding:20px;
+
+}
+
+
+
+#letterPage p{
+
+    line-height:1.8;
+
+    font-size:24px;
+
+}

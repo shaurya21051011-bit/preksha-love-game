@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preksha ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE 1 -->
+
+    <div class="screen" id="page1">
+
+        <h1>HAPPY GIRLFRIEND'S DAY ❤️</h1>
+
+        <h2>PREKSHA</h2>
+
+        <button onclick="startLove()">
+            LOVE.EXE
+        </button>
+
+    </div>
+
+
+
+    <!-- LOADING SCREEN -->
+
+    <div id="loading" class="hidden">
+
+        <h1>LOVE.EXE</h1>
+
+        <h2>Launching...</h2>
+
+        <div class="bar">
+            <div id="progress"></div>
+        </div>
+
+        <p>
+            Loading Preksha.dll ❤️
+        </p>
+
+    </div>
+
+
+
+    <!-- PAGE 2 -->
+
+    <div id="page2" class="hidden">
+
+        <div class="pixel-boy">
+            👦🏻
+        </div>
+
+        <h2>
+            Hey Preksha ❤️
+        </h2>
+
+        <p>
+            I made something for you...
+            <br><br>
+            Do you wanna see it?
+        </p>
+
+        <button onclick="achievement()">
+            YES ❤️
+        </button>
+
+        <button id="noBtn">
+            NO 😭
+        </button>
+
+    </div>
+
+
+
+    <!-- ACHIEVEMENT PAGE -->
+
+    <div id="achievement" class="hidden">
+
+        <div class="cat">
+
+            <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2puazdsZXQzdHd4ZDk0ZTM0c2xtdmhoOW96aG9zZDcwajR6ZTExMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uthcptb7ZQZc2q6UZs/giphy.gif">
+
+        </div>
+
+        <h1>
+            +100 Love Points ❤️
+        </h1>
+
+        <div class="achievement-box">
+
+            🏆
+
+            <div>
+
+                <p>Achievement Unlocked</p>
+
+                <h2>Best Girlfriend</h2>
+
+            </div>
+
+        </div>
+
+        <div class="hearts">
+            ❤️ 💗 💕 💖 ❤️
+        </div>
+
+        <button onclick="nextPage()">
+            CONTINUE ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- AMAZING PAGE -->
+
+    <div id="amazing" class="hidden">
+
+        <div class="cat">
+            🐱
+        </div>
+
+        <h1>
+            Do you know how amazing you are cutiee??? ❤️
+        </h1>
+
+        <button onclick="answer('not')">
+            Not really 😭
+        </button>
+
+        <button onclick="answer('maybe')">
+            Maybe 🤔
+        </button>
+
+        <button onclick="answer('yes')">
+            Yes ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- RESULT PAGE -->
+
+    <div id="result" class="hidden">
+
+        <div class="cat">
+
+            <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2puazdsZXQzdHd4ZDk0ZTM0c2xtdmhoOW96aG9zZDcwajR6ZTExMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uthcptb7ZQZc2q6UZs/giphy.gif">
+
+        </div>
+
+        <h1 id="resultText"></h1>
+
+        <button onclick="finalPage()">
+            CONTINUE ❤️
+        </button>
+
+    </div>
+
+
+
+    <!-- GIFTS PAGE -->
+
+<div id="gifts" class="hidden">
+
+    <h1>Here are a few things for u ❤️</h1>
+
+    <button onclick="showHug()">
+        🤗 Hug
+    </button>
+
+    <button onclick="showFlowers()">
+        💐 Flowers
+    </button>
+
+    <button onclick="showLetterIntro()">
+        💌 Letter
+    </button>
+
+</div>
+
+
+
+<!-- HUG PAGE -->
+
+<div id="hugPage" class="hidden">
+
+    <h1>A hug for you 🤗</h1>
+
+    <img
+        src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3g5eWs4Z3E0dmw0ZnFrMTJ2bDZkeDhuMnZwOHY4Y3Rvbm52eHNpdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0OgdJVNjbcIifqSb7U/giphy.gif"
+        width="300">
+
+    <br><br>
+
+    <button onclick="backToGifts()">
+        ⬅ Back
+    </button>
+
+</div>
+
+
+
+<!-- FLOWERS PAGE -->
+
+<div id="flowersPage" class="hidden">
+
+    <h1>Flowers for the prettiest girl 💐</h1>
+
+    <img
+        src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXA2bjZ3emFvNW1scnE2eXN0YjFqZnNmMG8xZmh3bTRyZW14dWdzdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gHKndZ31j9Xo3C3cn1/giphy.gif"
+        width="300">
+
+    <br><br>
+
+    <button onclick="backToGifts()">
+        ⬅ Back
+    </button>
+
+</div>
+
+
+
+<!-- LETTER INTRO -->
+
+<div id="letterIntro" class="hidden">
+
+    <h1>💌</h1>
+
+    <h2>Only for your eyes ❤️</h2>
+
+    <button onclick="openLetter()">
+        OPEN LETTER
+    </button>
+
+    <br><br>
+
+    <button onclick="backToGifts()">
+        ⬅ Back
+    </button>
+
+</div>
+
+
+
+<!-- LETTER PAGE -->
+
+<div id="letterPage" class="hidden">
+
+    <h1>To the most amazing girlfriend ❤️</h1>
+
+    <p>
+
+        I just wanted to make this tiny game to remind you
+        how much you mean to me.
+
+        <br><br>
+
+        Every day with you feels like unlocking
+        a new beautiful achievement.
+
+        <br><br>
+
+        Thank you for being you.
+
+        <br><br>
+
+        I love you endlessly. ❤️
+
+    </p>
+
+    <br><br>
+
+    <button onclick="backToGifts()">
+        ⬅ Back to Gifts
+    </button>
+
+</div>
+
+
+<audio id="clickSound" src="click.mp3"></audio>
+<script src="script.js"></script>
+
+</body>
+
+</html>
